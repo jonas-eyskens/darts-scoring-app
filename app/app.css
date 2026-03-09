@@ -3,13 +3,15 @@
 @theme {
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif,
     "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+
+  --color-theme-light-grey: #dfe6e9;
+  --color-theme-dark-grey: #b2bec3;
+  
+  --color-theme-light-green: #55efc4;
+  --color-theme-dark-green: #00b894;
 }
 
 html,
 body {
-  @apply bg-white dark:bg-gray-950;
-
-  @media (prefers-color-scheme: dark) {
-    color-scheme: dark;
-  }
+  @apply bg-theme-light-grey;
 }
